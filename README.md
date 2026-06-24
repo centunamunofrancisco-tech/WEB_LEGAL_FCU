@@ -23,6 +23,9 @@ fcu-legal-web/
         └── logo-upse-transparente.png
 ```
 
+## Nota:
+Estos archivos son dedicados para la web, hacer uso correcto de acuerdo al usuario o dependiendo de la estructura de la web que se vaya a realizar, se recomienda que estos archivos se cambien y se usen de acuerdo al archivo denominado bajo su propio nombre.
+
 ## Publicar en GitHub Pages
 
 1. Crear un repositorio en GitHub llamado `fcu-legal-web`.
